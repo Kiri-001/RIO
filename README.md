@@ -2,7 +2,6 @@ A board designed to charge a 12V battery of various chemistries (mainly LiFePo4,
 
 <p>
 <img src="images/RIO L.png" width="300" />
-<img src="images/RIO C.png" width="300" />
 <img src="images/RIO R.png" width="300" />
 </p>
 
